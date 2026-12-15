@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  line-height: 1.5;
+}
+
+#root > div {
+  max-width: 760px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+.header,
+.Footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.Footer {
+  font-size: 0.9rem;
+}
+
+.About,
+.Skills,
+.Experience,
+.Projects {
+  padding: 24px;
+  border-bottom: 1px solid #000000;
+}
+
+.Projects {
+  border-bottom: none;
+}
+
+.About h1,
+.Skills h1,
+.Experience h1,
+.Projects h1 {
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+}
+
+.About {
+  text-align: center;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 12px auto;
+  border: 1px solid #000000;
+}
+
+.About p {
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.Skills p,
+.Experience p,
+.Projects p {
+  margin-bottom: 8px;
+}
+
+.Skills button,
+.Experience button,
+.Projects button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+  cursor: pointer;
+}
+
+.Skills button:hover,
+.Experience button:hover,
+.Projects button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.Skills form,
+.Experience form,
+.Projects form {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.Skills input,
+.Experience input,
+.Projects input {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+}
+
+@media (max-width: 600px) {
+  .About,
+  .Skills,
+  .Experience,
+  .Projects {
+    padding: 18px 14px;
+  }
+
+  .Skills form,
+  .Experience form,
+  .Projects form {
+    flex-direction: column;
+  }
+}

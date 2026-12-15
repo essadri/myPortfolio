@@ -1,0 +1,9 @@
+function Header({ title }) {
+  return (
+    <div className="header">
+      <p>{title}</p>
+    </div>
+  );
+}
+
+export default Header;
